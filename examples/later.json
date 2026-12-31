@@ -1,0 +1,16 @@
+{
+  "conversations": [
+    {"id": "print-room", "title": "Print room", "messages": [
+      {"id": "reply", "parent_id": "question", "role": "assistant", "text": "Beside the press."},
+      {"id": "question", "parent_id": null, "role": "user", "text": "Where are the test sheets?"}
+    ]},
+    {"id": "seed-library", "title": "Seed library", "messages": [
+      {"id": "second-note", "parent_id": "question", "role": "assistant", "text": "The basil packets."},
+      {"id": "question", "parent_id": null, "role": "user", "text": "What is ready for pickup?"}
+    ]},
+    {"id": "map-desk", "title": "Map desk", "messages": [
+      {"id": "question", "parent_id": null, "role": "user", "text": "Which trail marker needs repainting?"},
+      {"id": "reply", "parent_id": "question", "role": "assistant", "text": "The west marker."}
+    ]}
+  ]
+}
